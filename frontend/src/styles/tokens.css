@@ -1,0 +1,68 @@
+/* Jetons de design ShopFlow : la seule source des couleurs, typos, espacements et rayons. */
+:root {
+  /* Couleurs de base */
+  --ink: #15171c;
+  --ink-2: #3a3d45;
+  --muted: #5b5f6b;
+  --subtle: #8a8d96;
+  --bg: #f7f7f5;
+  --surface: #ffffff;
+  --surface-2: #f1f1ee;
+  --border: #e6e6e1;
+  --border-strong: #c9cbd1;
+
+  /* Accent (réservé aux actions) */
+  --accent: #4338ca;
+  --accent-hover: #3730a3;
+  --accent-ink: #312e81;
+  --accent-soft: #eef0ff;
+  --accent-ring: #818cf8;
+
+  /* États */
+  --success: #15803d;
+  --success-soft: #e8f5ec;
+  --warning: #a15c07;
+  --warning-soft: #fdf3e1;
+  --danger: #b42318;
+  --danger-soft: #fdecea;
+  --info-soft: #eef2f7;
+
+  /* Teintes des visuels produits */
+  --tone-indigo: #eef0ff;
+  --tone-indigo-ink: #4338ca;
+  --tone-amber: #fdf3e1;
+  --tone-amber-ink: #a15c07;
+  --tone-green: #e8f5ec;
+  --tone-green-ink: #15803d;
+  --tone-stone: #efede8;
+  --tone-stone-ink: #15171c;
+  --tone-sky: #e6f1fb;
+  --tone-sky-ink: #0c4a7c;
+
+  /* Typographie */
+  --font-body: 'Inter', system-ui, -apple-system, 'Segoe UI', sans-serif;
+  --font-display: 'Space Grotesk', 'Inter', system-ui, sans-serif;
+
+  /* Espacements (grille de 4/8 px) */
+  --s-1: 4px;
+  --s-2: 8px;
+  --s-3: 12px;
+  --s-4: 16px;
+  --s-5: 24px;
+  --s-6: 32px;
+  --s-7: 48px;
+  --s-8: 64px;
+
+  /* Rayons et ombres */
+  --r-sm: 8px;
+  --r-md: 10px;
+  --r-lg: 14px;
+  --r-xl: 20px;
+  --shadow-sm: 0 1px 2px rgb(21 23 28 / 0.06);
+  --shadow-md: 0 8px 24px -12px rgb(21 23 28 / 0.18);
+  --shadow-lg: 0 24px 48px -16px rgb(21 23 28 / 0.28);
+
+  --container: 1240px;
+  --header-h: 72px;
+  --ease: cubic-bezier(0.2, 0.7, 0.2, 1);
+}
