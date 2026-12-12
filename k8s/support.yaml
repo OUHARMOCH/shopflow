@@ -1,0 +1,110 @@
+# Keycloak, Mailhog et Zipkin (images officielles)
+apiVersion: v1
+kind: ConfigMap
+metadata:
+  name: keycloak-realm
+  namespace: shopflow
+data:
+  # Copiez ici infra/keycloak/shopflow-realm.json :
+  #   kubectl -n shopflow create configmap keycloak-realm --from-file=../infra/keycloak/shopflow-realm.json --dry-run=client -o yaml
+  README: "Voir le commentaire ci-dessus"
+---
+apiVersion: apps/v1
+kind: Deployment
+metadata:
+  name: keycloak
+  namespace: shopflow
+spec:
+  replicas: 1
+  selector:
+    matchLabels: { app: keycloak }
+  template:
+    metadata:
+      labels: { app: keycloak }
+    spec:
+      containers:
+        - name: keycloak
+          image: quay.io/keycloak/keycloak:25.0
+          args: ["start-dev", "--import-realm", "--http-relative-path=/auth"]
+          ports: [{ containerPort: 8080 }]
+          env:
+            - { name: KEYCLOAK_ADMIN, value: admin }
+            - name: KEYCLOAK_ADMIN_PASSWORD
+              valueFrom: { secretKeyRef: { name: shopflow-secrets, key: KEYCLOAK_ADMIN_PASSWORD } }
+            - { name: KC_DB, value: postgres }
+            - { name: KC_DB_URL, value: "jdbc:postgresql://postgres:5432/keycloak_db" }
+            - name: KC_DB_USERNAME
+              valueFrom: { secretKeyRef: { name: shopflow-secrets, key: DB_USER } }
+            - name: KC_DB_PASSWORD
+              valueFrom: { secretKeyRef: { name: shopflow-secrets, key: DB_PASSWORD } }
+            - { name: KC_HOSTNAME, value: "http://shopflow.local/auth" }
+            - { name: KC_HOSTNAME_BACKCHANNEL_DYNAMIC, value: "true" }
+            - { name: KC_PROXY_HEADERS, value: xforwarded }
+          volumeMounts:
+            - { name: realm, mountPath: /opt/keycloak/data/import }
+      volumes:
+        - name: realm
+          configMap: { name: keycloak-realm }
+---
+apiVersion: v1
+kind: Service
+metadata:
+  name: keycloak
+  namespace: shopflow
+spec:
+  selector: { app: keycloak }
+  ports: [{ port: 8080 }]
+---
+apiVersion: apps/v1
+kind: Deployment
+metadata:
+  name: mailhog
+  namespace: shopflow
+spec:
+  replicas: 1
+  selector:
+    matchLabels: { app: mailhog }
+  template:
+    metadata:
+      labels: { app: mailhog }
+    spec:
+      containers:
+        - name: mailhog
+          image: mailhog/mailhog:v1.0.1
+          ports: [{ containerPort: 1025 }, { containerPort: 8025 }]
+---
+apiVersion: v1
+kind: Service
+metadata:
+  name: mailhog
+  namespace: shopflow
+spec:
+  selector: { app: mailhog }
+  ports: [{ name: smtp, port: 1025 }, { name: web, port: 8025 }]
+---
+apiVersion: apps/v1
+kind: Deployment
+metadata:
+  name: zipkin
+  namespace: shopflow
+spec:
+  replicas: 1
+  selector:
+    matchLabels: { app: zipkin }
+  template:
+    metadata:
+      labels: { app: zipkin }
+    spec:
+      containers:
+        - name: zipkin
+          image: openzipkin/zipkin:3
+          ports: [{ containerPort: 9411 }]
+---
+apiVersion: v1
+kind: Service
+metadata:
+  name: zipkin
+  namespace: shopflow
+spec:
+  selector: { app: zipkin }
+  ports: [{ port: 9411 }]

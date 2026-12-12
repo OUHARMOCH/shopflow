@@ -1,0 +1,116 @@
+{
+  "realm": "shopflow",
+  "enabled": true,
+  "displayName": "ShopFlow",
+  "registrationAllowed": true,
+  "registrationEmailAsUsername": true,
+  "loginWithEmailAllowed": true,
+  "duplicateEmailsAllowed": false,
+  "resetPasswordAllowed": true,
+  "rememberMe": true,
+  "bruteForceProtected": true,
+  "failureFactor": 5,
+  "waitIncrementSeconds": 60,
+  "maxFailureWaitSeconds": 900,
+  "passwordPolicy": "length(8) and digits(1) and upperCase(1)",
+  "internationalizationEnabled": true,
+  "supportedLocales": [
+    "fr",
+    "en"
+  ],
+  "defaultLocale": "fr",
+  "accessTokenLifespan": 900,
+  "ssoSessionIdleTimeout": 1800,
+  "roles": {
+    "realm": [
+      {
+        "name": "CUSTOMER",
+        "description": "Client de la boutique"
+      },
+      {
+        "name": "ADMIN",
+        "description": "Gestion du catalogue et des commandes"
+      },
+      {
+        "name": "default-roles-shopflow",
+        "composite": true,
+        "composites": {
+          "realm": [
+            "CUSTOMER",
+            "offline_access",
+            "uma_authorization"
+          ]
+        }
+      }
+    ]
+  },
+  "defaultRole": {
+    "name": "default-roles-shopflow"
+  },
+  "clients": [
+    {
+      "clientId": "shopflow-frontend",
+      "name": "ShopFlow (site web)",
+      "enabled": true,
+      "publicClient": true,
+      "protocol": "openid-connect",
+      "standardFlowEnabled": true,
+      "directAccessGrantsEnabled": false,
+      "implicitFlowEnabled": false,
+      "serviceAccountsEnabled": false,
+      "redirectUris": [
+        "http://localhost:5173/*",
+        "http://localhost:3000/*",
+        "http://shopflow.local/*"
+      ],
+      "webOrigins": [
+        "http://localhost:5173",
+        "http://localhost:3000",
+        "http://shopflow.local"
+      ],
+      "attributes": {
+        "pkce.code.challenge.method": "S256",
+        "post.logout.redirect.uris": "http://localhost:5173/*##http://localhost:3000/*##http://shopflow.local/*"
+      }
+    }
+  ],
+  "users": [
+    {
+      "username": "client@shopflow.ma",
+      "email": "client@shopflow.ma",
+      "emailVerified": true,
+      "enabled": true,
+      "firstName": "Mustapha",
+      "lastName": "Ouharmoch",
+      "credentials": [
+        {
+          "type": "password",
+          "value": "Client123!",
+          "temporary": false
+        }
+      ],
+      "realmRoles": [
+        "default-roles-shopflow"
+      ]
+    },
+    {
+      "username": "admin@shopflow.ma",
+      "email": "admin@shopflow.ma",
+      "emailVerified": true,
+      "enabled": true,
+      "firstName": "Admin",
+      "lastName": "ShopFlow",
+      "credentials": [
+        {
+          "type": "password",
+          "value": "Admin123!",
+          "temporary": false
+        }
+      ],
+      "realmRoles": [
+        "default-roles-shopflow",
+        "ADMIN"
+      ]
+    }
+  ]
+}
