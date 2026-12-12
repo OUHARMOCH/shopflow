@@ -28,8 +28,8 @@ export default function HomePage() {
           <h1>La tech qui vous suit, livrée en 48 h.</h1>
           <p>Casques, ordinateurs, montres connectées : des produits testés, au meilleur prix, avec paiement à la livraison.</p>
           <div className="hero__actions">
-            <Link to="/catalogue" className="btn btn--light btn--lg">Découvrir le catalogue <Icon name="arrowRight" size={18} /></Link>
-            <Link to="/catalogue?promo=true" className="btn btn--outline-light btn--lg">Voir les promotions</Link>
+            <Link to="/catalogue" className="btn btn--primary btn--lg">Découvrir le catalogue <Icon name="arrowRight" size={18} /></Link>
+            <Link to="/catalogue?promo=true" className="btn btn--secondary btn--lg">Voir les promotions</Link>
           </div>
         </div>
         {hero ? (

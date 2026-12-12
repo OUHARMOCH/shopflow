@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="280" height="280" viewBox="0 0 280 280" fill="none" stroke="#2b1d1d" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" opacity="0.13">
+  <!-- Motif original d'icônes shopping au trait, répété en fond -->
+  <g transform="translate(18 20)"><path d="M4 12h28l-3 26H7z"/><path d="M11 12V8a7 7 0 0 1 14 0v4"/></g>
+  <g transform="translate(96 14)"><path d="M2 4h7l5 22h22l4-15H12"/><circle cx="16" cy="33" r="2.5"/><circle cx="32" cy="33" r="2.5"/></g>
+  <g transform="translate(186 24) rotate(-20 20 20)"><path d="M4 4h18l16 16l-18 18L4 22z"/><circle cx="12" cy="12" r="2.5"/><path d="M18 26l10-10"/></g>
+  <g transform="translate(30 104)"><path d="M17 9a4 4 0 1 1 4 4v3l17 11H4l17-11"/></g>
+  <g transform="translate(118 96)"><circle cx="14" cy="14" r="11"/><path d="M22 22l10 10"/></g>
+  <g transform="translate(196 100)"><path d="M2 14h36v24H2zM6 14V8h28v6M20 8v30"/><path d="M20 8c-4-8-12-6-10-1c1 2 6 1 10 1c4 0 9 1 10-1c2-5-6-7-10 1"/></g>
+  <g transform="translate(16 196)"><path d="M2 14l4-10h32l4 10"/><path d="M2 14c0 4 7 4 7 0c0 4 7 4 7 0c0 4 7 4 7 0c0 4 7 4 7 0c0 4 7 4 7 0"/><path d="M5 18v18h34V18M16 36V24h12v12"/></g>
+  <g transform="translate(108 196)"><rect x="2" y="6" width="40" height="28" rx="3"/><path d="M2 14h40M8 26h10"/></g>
+  <g transform="translate(200 190)"><circle cx="20" cy="20" r="17"/><path d="M13 27l14-14"/><circle cx="14" cy="14" r="2"/><circle cx="26" cy="26" r="2"/></g>
+</svg>

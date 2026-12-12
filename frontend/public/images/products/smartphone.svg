@@ -1,14 +1,14 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" role="img"><rect width="800" height="600" fill="#e3eefb"/><circle cx="640" cy="120" r="170" fill="#fff" opacity="0.35"/><ellipse cx="400" cy="512" rx="230" ry="22" fill="#000" opacity="0.07"/>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" role="img"><rect width="800" height="600" fill="#ece9ee"/><circle cx="640" cy="120" r="170" fill="#fff" opacity="0.35"/><ellipse cx="400" cy="512" rx="230" ry="22" fill="#000" opacity="0.07"/>
 <g transform="rotate(-8 470 300)">
-<rect x="420" y="100" width="210" height="400" rx="36" fill="#0c4a7c"/>
-<rect x="446" y="126" width="96" height="140" rx="26" fill="#0a3a61"/>
-<circle cx="494" cy="166" r="24" fill="#1d2028"/><circle cx="494" cy="166" r="12" fill="#1e3a5f"/>
-<circle cx="494" cy="226" r="24" fill="#1d2028"/><circle cx="494" cy="226" r="12" fill="#1e3a5f"/>
+<rect x="420" y="100" width="210" height="400" rx="36" fill="#3b2424"/>
+<rect x="446" y="126" width="96" height="140" rx="26" fill="#2b1d1d"/>
+<circle cx="494" cy="166" r="24" fill="#1d2028"/><circle cx="494" cy="166" r="12" fill="#4a3836"/>
+<circle cx="494" cy="226" r="24" fill="#1d2028"/><circle cx="494" cy="226" r="12" fill="#4a3836"/>
 <circle cx="580" cy="150" r="10" fill="#fde68a"/>
 </g>
 <rect x="190" y="90" width="220" height="420" rx="38" fill="#1d2028"/>
 <rect x="202" y="102" width="196" height="396" rx="28" fill="url(#wall)"/>
-<defs><linearGradient id="wall" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#38bdf8"/><stop offset="1" stop-color="#4338ca"/></linearGradient></defs>
+<defs><linearGradient id="wall" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#f3c9c0"/><stop offset="1" stop-color="#9b5b52"/></linearGradient></defs>
 <circle cx="300" cy="118" r="7" fill="#1d2028"/>
 <text x="300" y="210" text-anchor="middle" font-family="Arial, sans-serif" font-weight="700" font-size="46" fill="#fff">09:41</text>
 <circle cx="300" cy="400" r="60" fill="#fff" opacity="0.18"/>

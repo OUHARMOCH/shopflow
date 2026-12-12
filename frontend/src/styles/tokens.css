@@ -1,47 +1,48 @@
-/* Jetons de design ShopFlow : la seule source des couleurs, typos, espacements et rayons. */
+/* Jetons de design ShopFlow, thème « boutique » : blanc cassé, encre brun espresso, rose poudré, serif Didone. */
 :root {
   /* Couleurs de base */
-  --ink: #15171c;
-  --ink-2: #3a3d45;
-  --muted: #5b5f6b;
-  --subtle: #8a8d96;
-  --bg: #f7f7f5;
+  --ink: #2b1d1d;
+  --ink-2: #4a3836;
+  --muted: #6e5f5c;
+  --subtle: #9c8f8b;
+  --bg: #fbf8f5;
   --surface: #ffffff;
-  --surface-2: #f1f1ee;
-  --border: #e6e6e1;
-  --border-strong: #c9cbd1;
+  --surface-2: #f5efea;
+  --border: #ebe3dd;
+  --border-strong: #cfc3bc;
 
-  /* Accent (réservé aux actions) */
-  --accent: #4338ca;
-  --accent-hover: #3730a3;
-  --accent-ink: #312e81;
-  --accent-soft: #eef0ff;
-  --accent-ring: #818cf8;
+  /* Accent : l'espresso porte les actions, le rose poudré les sélections */
+  --accent: #3b2424;
+  --accent-hover: #241515;
+  --accent-ink: #5c3434;
+  --accent-soft: #f6e8e4;
+  --accent-ring: #c99b93;
+  --blush: #f3e2dd;
 
-  /* États */
-  --success: #15803d;
-  --success-soft: #e8f5ec;
-  --warning: #a15c07;
-  --warning-soft: #fdf3e1;
-  --danger: #b42318;
-  --danger-soft: #fdecea;
-  --info-soft: #eef2f7;
+  /* États (tons chauds, contrastes AA) */
+  --success: #2f6b3f;
+  --success-soft: #e8f1e8;
+  --warning: #8f5a14;
+  --warning-soft: #f8eedd;
+  --danger: #a8322b;
+  --danger-soft: #f9e6e3;
+  --info-soft: #f5efea;
 
-  /* Teintes des visuels produits */
-  --tone-indigo: #eef0ff;
-  --tone-indigo-ink: #4338ca;
-  --tone-amber: #fdf3e1;
-  --tone-amber-ink: #a15c07;
-  --tone-green: #e8f5ec;
-  --tone-green-ink: #15803d;
-  --tone-stone: #efede8;
-  --tone-stone-ink: #15171c;
-  --tone-sky: #e6f1fb;
-  --tone-sky-ink: #0c4a7c;
+  /* Fonds des visuels produits */
+  --tone-indigo: #f6e8e4;
+  --tone-indigo-ink: #5c3434;
+  --tone-amber: #f5ece2;
+  --tone-amber-ink: #7a4d1e;
+  --tone-green: #eef0ea;
+  --tone-green-ink: #3f5a3a;
+  --tone-stone: #f1ebe6;
+  --tone-stone-ink: #2b1d1d;
+  --tone-sky: #ece9ee;
+  --tone-sky-ink: #4a3a55;
 
   /* Typographie */
-  --font-body: 'Inter', system-ui, -apple-system, 'Segoe UI', sans-serif;
-  --font-display: 'Space Grotesk', 'Inter', system-ui, sans-serif;
+  --font-body: 'Jost', 'Inter', system-ui, -apple-system, 'Segoe UI', sans-serif;
+  --font-display: 'Bodoni Moda', 'Didot', 'Playfair Display', Georgia, serif;
 
   /* Espacements (grille de 4/8 px) */
   --s-1: 4px;
@@ -53,16 +54,18 @@
   --s-7: 48px;
   --s-8: 64px;
 
-  /* Rayons et ombres */
-  --r-sm: 8px;
-  --r-md: 10px;
-  --r-lg: 14px;
-  --r-xl: 20px;
-  --shadow-sm: 0 1px 2px rgb(21 23 28 / 0.06);
-  --shadow-md: 0 8px 24px -12px rgb(21 23 28 / 0.18);
-  --shadow-lg: 0 24px 48px -16px rgb(21 23 28 / 0.28);
+  /* Rayons et ombres : angles nets, arches pour les visuels */
+  --r-sm: 4px;
+  --r-md: 4px;
+  --r-lg: 6px;
+  --r-xl: 8px;
+  --r-arch: 999px 999px 6px 6px;
+  --shadow-sm: 0 1px 2px rgb(43 29 29 / 0.06);
+  --shadow-md: 0 10px 28px -16px rgb(43 29 29 / 0.25);
+  --shadow-lg: 0 26px 50px -24px rgb(43 29 29 / 0.35);
 
+  --pattern: url('/images/pattern-shopping.svg');
   --container: 1240px;
-  --header-h: 72px;
+  --header-h: 76px;
   --ease: cubic-bezier(0.2, 0.7, 0.2, 1);
 }
