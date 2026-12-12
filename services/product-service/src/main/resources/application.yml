@@ -1,0 +1,31 @@
+server:
+  port: ${PORT:8082}
+
+spring:
+  application:
+    name: product-service
+  config:
+    import: optional:configserver:${CONFIG_SERVER_URL:http://localhost:8888}
+  datasource:
+    url: jdbc:postgresql://${DB_HOST:localhost}:${DB_PORT:5432}/product_db
+    username: ${DB_USER:shopflow}
+    password: ${DB_PASSWORD:shopflow}
+  jpa:
+    open-in-view: false
+    hibernate:
+      ddl-auto: none   # le schéma appartient à Flyway (src/main/resources/db/migration)
+    properties:
+      hibernate.jdbc.time_zone: UTC
+  flyway:
+    enabled: true
+  kafka:
+    consumer:
+      group-id: ${spring.application.name}
+  data:
+    web:
+      pageable:
+        max-page-size: 50
+
+springdoc:
+  swagger-ui:
+    path: /swagger-ui.html
