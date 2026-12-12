@@ -1,0 +1,5 @@
+com.shopflow.common.config.ShopflowCoreAutoConfiguration
+com.shopflow.common.config.ShopflowWebAutoConfiguration
+com.shopflow.common.config.ShopflowSecurityAutoConfiguration
+com.shopflow.common.config.ShopflowKafkaAutoConfiguration
+com.shopflow.common.config.ShopflowJdbcAutoConfiguration
