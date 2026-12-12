@@ -64,7 +64,7 @@ export function CartDrawer() {
             <ul className="drawer__lines">
               {lines.map((line) => (
                 <li key={line.productId} className={line.productId === lastAdded ? 'is-new' : undefined}>
-                  <ProductVisual categorySlug={line.categorySlug} size="sm" />
+                  <ProductVisual categorySlug={line.categorySlug} imageUrl={line.imageUrl} size="sm" />
                   <div className="drawer__line-body">
                     <Link to={`/produits/${line.productId}`} onClick={closeDrawer}>{line.name}</Link>
                     <span className="muted">{formatMAD(line.price)}</span>

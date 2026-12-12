@@ -186,6 +186,9 @@ button:disabled { cursor: not-allowed; }
 .visual--sm { width: 56px; height: 56px; aspect-ratio: auto; flex: none; border-radius: var(--r-md); }
 .visual--lg { aspect-ratio: 1 / 1; }
 .visual--muted { opacity: 0.55; filter: grayscale(0.6); }
+.visual--image { overflow: hidden; background: var(--surface-2); }
+.visual--image img { width: 100%; height: 100%; object-fit: cover; }
+.visual--sm.visual--image img { object-fit: cover; transform: scale(1.35); }
 .visual--indigo { background: var(--tone-indigo); color: var(--tone-indigo-ink); }
 .visual--amber { background: var(--tone-amber); color: var(--tone-amber-ink); }
 .visual--green { background: var(--tone-green); color: var(--tone-green-ink); }
@@ -335,8 +338,8 @@ select { height: 44px; padding: 0 12px; border: 1px solid var(--border-strong); 
 .drawer__footer { display: grid; gap: var(--s-2); padding: var(--s-4) var(--s-5) var(--s-5); border-top: 1px solid var(--border); }
 .drawer__footer .display { font-size: 24px; }
 .free-shipping { display: grid; gap: var(--s-2); padding: var(--s-3) var(--s-5); background: var(--bg); font-size: 14px; }
-.free-shipping span:first-child { display: inline-flex; align-items: center; gap: 6px; }
-.free-shipping__bar { height: 6px; border-radius: 3px; background: var(--border); overflow: hidden; }
+.free-shipping > span:first-child { display: inline-flex; align-items: center; gap: 6px; }
+.free-shipping__bar { display: block; height: 6px; border-radius: 3px; background: var(--border); overflow: hidden; }
 .free-shipping__bar span { display: block; height: 100%; background: var(--success); border-radius: 3px; transition: width 0.4s var(--ease); }
 
 /* ============ Commande ============ */

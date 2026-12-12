@@ -52,6 +52,7 @@ export function CartProvider({ children }: { children: ReactNode }) {
         name: product.name,
         price: product.price,
         categorySlug: product.categorySlug,
+        imageUrl: product.imageUrl,
         maxQuantity: Math.min(product.availableStock, MAX_QUANTITY_PER_ITEM),
       },
     });

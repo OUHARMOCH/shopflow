@@ -53,7 +53,7 @@ export default function ProductPage() {
         </nav>
         <div className="product-detail">
           <div className="product-detail__media">
-            <ProductVisual categorySlug={p.categorySlug} size="lg" muted={outOfStock} />
+            <ProductVisual categorySlug={p.categorySlug} imageUrl={p.imageUrl} alt={p.name} size="lg" muted={outOfStock} />
           </div>
 
           <div className="product-detail__info">

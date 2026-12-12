@@ -16,6 +16,8 @@ export interface Product {
   description: string;
   price: number;
   oldPrice: number | null;
+  /** Image du produit (illustration ou photo), null si aucune. */
+  imageUrl: string | null;
   categorySlug: string;
   categoryName: string;
   featured: boolean;

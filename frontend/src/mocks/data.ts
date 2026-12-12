@@ -55,11 +55,19 @@ export function stockStatusOf(available: number): StockStatus {
   return available <= 5 ? 'LOW_STOCK' : 'IN_STOCK';
 }
 
+const images: Record<string, string> = {
+  'p-casque-anc': 'casque-anc', 'p-montre-sport': 'montre-sport', 'p-clavier-rgb': 'clavier-rgb',
+  'p-souris-ergo': 'souris-ergo', 'p-enceinte-bt': 'enceinte-bt', 'p-sac-15': 'sac-15',
+  'p-chargeur-65': 'chargeur-65', 'p-ecouteurs': 'ecouteurs', 'p-portable-14': 'portable-14',
+  'p-smartphone': 'smartphone', 'p-batterie-20k': 'batterie-20k', 'p-barre-son': 'barre-son',
+};
+
 export const mockProducts: Product[] = seeds.map(
   ([id, sku, name, cat, price, oldPrice, stock, rating, reviewCount, featured, description, specs]) => {
     const category = categories.find((c) => c.slug === cat)!;
     return {
       id, sku, name, description, price, oldPrice, featured, rating, reviewCount, specs,
+      imageUrl: images[id] ? `/images/products/${images[id]}.svg` : null,
       categorySlug: category.slug,
       categoryName: category.name,
       availableStock: stock,

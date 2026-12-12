@@ -45,7 +45,7 @@ export default function CartPage() {
                   <tr key={line.productId}>
                     <th scope="row">
                       <div className="cart-item">
-                        <ProductVisual categorySlug={line.categorySlug} size="sm" />
+                        <ProductVisual categorySlug={line.categorySlug} imageUrl={line.imageUrl} size="sm" />
                         <Link to={`/produits/${line.productId}`}>{line.name}</Link>
                       </div>
                     </th>

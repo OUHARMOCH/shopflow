@@ -174,7 +174,7 @@ export default function CheckoutPage() {
           <ul className="summary__items">
             {lines.map((l) => (
               <li key={l.productId}>
-                <ProductVisual categorySlug={l.categorySlug} size="sm" />
+                <ProductVisual categorySlug={l.categorySlug} imageUrl={l.imageUrl} size="sm" />
                 <span><strong>{l.name}</strong><span className="muted">Quantité : {l.quantity}</span></span>
                 <span>{formatMAD(l.price * l.quantity)}</span>
               </li>

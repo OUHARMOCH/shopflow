@@ -39,3 +39,10 @@ src/
 ├── lib/           formatage, règles de prix, client HTTP
 └── styles/        jetons de design + feuille de style
 ```
+
+## Images des produits
+
+Les 12 produits de démonstration ont chacun une illustration originale dans `public/images/products/`
+(par exemple `casque-anc.svg`). Pour mettre de vraies photos, déposez-les dans ce dossier et changez
+l'extension dans `src/mocks/data.ts` (ou le champ `imageUrl` côté Product Service). Si une image manque
+ou ne charge pas, le site affiche automatiquement une tuile colorée de la catégorie.

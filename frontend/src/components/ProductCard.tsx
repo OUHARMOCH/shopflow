@@ -16,7 +16,7 @@ export function ProductCard({ product }: { product: Product }) {
   return (
     <article className="product-card">
       <Link to={href} className="product-card__media" tabIndex={-1} aria-hidden="true">
-        <ProductVisual categorySlug={product.categorySlug} muted={outOfStock} />
+        <ProductVisual categorySlug={product.categorySlug} imageUrl={product.imageUrl} muted={outOfStock} />
         {discount !== null && <span className="product-card__badge">−{discount} %</span>}
       </Link>
       <div className="product-card__body">

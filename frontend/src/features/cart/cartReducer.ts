@@ -5,6 +5,7 @@ export interface CartLine {
   name: string;
   price: number;
   categorySlug: string;
+  imageUrl?: string | null;
   quantity: number;
   /** Plafond = min(stock disponible, limite par commande). */
   maxQuantity: number;

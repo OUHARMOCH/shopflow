@@ -34,7 +34,7 @@ export default function HomePage() {
         </div>
         {hero ? (
           <Link to={`/produits/${hero.id}`} className="hero__product">
-            <ProductVisual categorySlug={hero.categorySlug} size="lg" />
+            <ProductVisual categorySlug={hero.categorySlug} imageUrl={hero.imageUrl} size="lg" />
             <span className="hero__product-info">
               <span>
                 <strong>{hero.name}</strong>
