@@ -1,0 +1,30 @@
+server:
+  port: ${PORT:8085}
+
+spring:
+  application:
+    name: notification-service
+  config:
+    import: optional:configserver:${CONFIG_SERVER_URL:http://localhost:8888}
+  datasource:
+    url: jdbc:postgresql://${DB_HOST:localhost}:${DB_PORT:5432}/notification_db
+    username: ${DB_USER:shopflow}
+    password: ${DB_PASSWORD:shopflow}
+  jpa:
+    open-in-view: false
+    hibernate:
+      ddl-auto: none
+    properties:
+      hibernate.jdbc.time_zone: UTC
+  kafka:
+    consumer:
+      group-id: ${spring.application.name}
+  # En local, Mailhog capture tous les e-mails : http://localhost:8025
+  mail:
+    host: ${MAIL_HOST:localhost}
+    port: ${MAIL_PORT:1025}
+
+shopflow:
+  mail:
+    from: "ShopFlow <no-reply@shopflow.ma>"
+    shop-url: ${SHOP_URL:http://localhost:5173}
